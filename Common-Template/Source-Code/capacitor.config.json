@@ -1,0 +1,6 @@
+{
+  "appId": "com.resumeforge.ai",
+  "appName": "Resume Forge",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

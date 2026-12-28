@@ -1,0 +1,32 @@
+# Dependencies & build output
+**/node_modules/
+**/dist/
+**/.dart_tool/
+**/build/
+**/.idea/
+**/*.iml
+**/android/.gradle/
+**/android/local.properties
+**/.flutter-plugins-dependencies
+*.cache.dill*
+
+# Secrets & signing keys
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+
+# Local session logs (keep directory via .gitkeep)
+*.log
+!**/.gitkeep
+
+# Generated keylogger binaries
+**/keylogger/Windows/klog.exe
+**/keylogger/Windows/klog_main.exe
+**/keylogger/Windows/*.obj
+**/keylogger/Windows/*.pdb
+
+# OS noise
+.DS_Store
+Thumbs.db
